@@ -60,7 +60,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <link rel="stylesheet" href="assets/login/fonts/icomoon/style.css">
     <link rel="stylesheet" href="assets/login/css/owl.carousel.min.css">
     <link rel="stylesheet" href="assets/login/css/style.css">
-    <title>Login #8</title>
+    <title>Login | Alpin E-Ticketing</title>
 </head>
 
 <body>
@@ -77,8 +77,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                         <div class="col-md-8">
                             <div class="mb-4">
                                 <h3>Sign In to <strong>Alpin E-Ticketing</strong></h3>
-                                <p class="mb-4">Lorem ipsum dolor sit amet elit. Sapiente sit aut eos consectetur
-                                    adipisicing.</p>
+                                <p class="mb-4">Sudah punya akun? <a href="register.php">Masuk di sini</a>.</p>
                             </div>
                             <?php if ($error): ?>
                                 <div class="alert alert-danger" role="alert">
